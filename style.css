@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Protest Riot", cursive;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url("bokeh.gif") center/cover no-repeat;
+}
+
+.container {
+  text-align: center;
+}
+
+.love-top {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  width: 150px;
+  opacity: 0.9;
+}
+
+.card {
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.card img {
+  width: 400px;
+}
+
+h1 {
+  margin: 30px 0;
+  font-size: 56px;
+  color: whitesmoke;
+
+  text-shadow:
+    0 0 10px #ff4da6,
+    0 0 20px #ff4da6,
+    2px 2px 0 #ff1493;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+button {
+  border: none;
+  padding: 15px 35px;
+  font-size: 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+
+.yes {
+  background: #22c55e;
+  color: white;
+}
+
+.no {
+  background: #ef4444;
+  color: white;
+}
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be my Valentine? ❤️</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Protest+Riot&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <img class="love-top" src="love-top.png" alt="">
+    
+    <div class="card">
+      <img id="mainGif" src="bear1.jpg" alt="cute">
+    </div>
+
+    <h1 id="question">Will you be my Valentine?</h1>
+
+    <div class="buttons">
+      <button id="yesBtn" class="yes">YES</button>
+      <button id="noBtn" class="no">No..</button>
+    </div>
+
+  </div>
+
+<script>
+  const yesBtn = document.getElementById("yesBtn");
+  const noBtn = document.getElementById("noBtn");
+  const question = document.getElementById("question");
+  const gif = document.getElementById("mainGif");
+
+  const noTexts = [
+    "Are you sure?",
+    "Really sure?",
+    "Think again 🥺",
+    "Last chance...",
+    "Don't do this 😭"
+  ];
+
+  let noCount = 0;
+
+  noBtn.addEventListener("click", () => {
+    question.textContent = "Will you be my Valentine?";
+    noBtn.textContent = noTexts[noCount % noTexts.length];
+    noCount++;
+
+    // Yes 버튼 점점 커짐
+    yesBtn.style.transform = `scale(${1 + noCount * 0.2})`;
+  });
+
+  yesBtn.addEventListener("click", () => {
+    gif.src = "bear-love.jpg";
+    question.textContent = "OK Yayyyyyyy!!!!!!!";
+    document.querySelector(".buttons").style.display = "none";
+  });
+</script>
+
+</body>
+</html>
